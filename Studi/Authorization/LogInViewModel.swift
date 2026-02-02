@@ -15,4 +15,6 @@ class LogInViewModel: ObservableObject {
     @Published var errorMessage = ""
     @Published var showTerms = false
     @Published var termsApplied = true
+    @Published var isLoading = false
+    @Published var error: APIError?
 }

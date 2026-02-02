@@ -10,25 +10,28 @@ import Combine
 
 struct RootView: View {
     @StateObject var vm = RootViewModel()
-    @EnvironmentObject var onBoardingVM: OnBoardingViewModel
-    @State var path = NavigationPath()
 
     var body: some View {
-        NavigationStack(path: $path) {
-            OnBoardingView(path: $path)
-                .environmentObject(onBoardingVM)
-                .navigationDestination(for: Destination.self) { destination in
-                    switch destination {
-                    case .logIn: LogInView(path: $path)
-                    case .signUp: SignUpView(path: $path)
-                    case .forgotPassword: ForgotPasswordView(path: $path)
-                    }
-                }
+        ZStack {
+            switch vm.path.last {
+            case .onBoarding: OnBoardingView(path: $vm.path)
+            case .logIn: LogInView(path: $vm.path)
+            case .signUp: SignUpView(path: $vm.path)
+            case .forgotPassword: ForgotPasswordView(path: $vm.path)
+            case .home: HomeView(path: $vm.path)
+            case .courses: CoursesView(path: $vm.path)
+            case .search: SearchView(path: $vm.path)
+            case .messages: MessagesView(path: $vm.path)
+            case .account: AccountView(path: $vm.path)
+            default: EmptyView(path: $vm.path)
+            }
+        }
+        .onAppear {
+            vm.checkUsersAuthorization(path: &vm.path)
         }
     }
 }
 
 #Preview {
     RootView()
-        .environmentObject(OnBoardingViewModel())
 }

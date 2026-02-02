@@ -7,10 +7,13 @@
 
 import Foundation
 import Combine
+import SwiftUI
 
 class ForgotPasswordViewModel: ObservableObject {
     @Published var errorMessage = ""
     @Published var email = ""
+    @Published var isLoading = false
+    @Published var error: APIError?
     
     func resetPassword(for email: String) {
         

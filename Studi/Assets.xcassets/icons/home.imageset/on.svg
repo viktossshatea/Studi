@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="23px" viewBox="0 0 22 23" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon/footer/home/on</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Home" transform="translate(-36, -730.4512)">
+            <g id="Footer" transform="translate(0, 701)">
+                <g id="Footer/on" transform="translate(31, 15)">
+                    <g id="icon/footer/home/on" transform="translate(4, 14)">
+                        <g id="Frame-28" transform="translate(1.1001, 1.2402)">
+                            <path d="M0,0 L21.7999992,0 L21.7999992,21.5193748 L0,21.5193748 Z" id="Frame-28-(Background)"></path>
+                        </g>
+                        <path d="M13.1999998,3.02500004 L20.2000008,8.2750001 C20.7036114,8.65270853 21,9.24548531 21,9.875 L21,19.375 C21,20.4795704 20.1045685,21.375 19,21.375 L5,21.375 C3.89543045,21.375 3,20.4795685 3,19.375 L3,9.875 C3,9.24548578 3.29638821,8.65270901 3.80000001,8.2750001 L10.8000002,3.02499995 C11.5111113,2.49166653 12.4888887,2.49166685 13.1999998,3.02500004 Z" id="home_1_fill" fill="#B8B8D2"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -27,7 +27,7 @@
                             </imageView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="Bcu-3y-fUS"/>
-                        <color key="backgroundColor" name="LounchBackground"/>
+                        <color key="backgroundColor" name="launchBackground"/>
                         <constraints>
                             <constraint firstItem="Bcu-3y-fUS" firstAttribute="centerX" secondItem="obG-Y5-kRd" secondAttribute="centerX" id="5cz-MP-9tL"/>
                             <constraint firstItem="hRA-Ua-NJj" firstAttribute="centerX" secondItem="Bcu-3y-fUS" secondAttribute="centerX" id="M1b-Bt-27Z"/>
@@ -44,7 +44,7 @@
     </scenes>
     <resources>
         <image name="launchScreen" width="281.66665649414062" height="275"/>
-        <namedColor name="LounchBackground">
+        <namedColor name="launchBackground">
             <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </namedColor>
     </resources>

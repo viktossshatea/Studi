@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="18px" viewBox="0 0 20 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>message_1_fill</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Home" transform="translate(-251, -733)" fill="#3D5CFF">
+            <g id="Footer" transform="translate(0, 701)">
+                <g id="Footer/off" transform="translate(245, 15)">
+                    <g id="icon/footer/notification/off" transform="translate(4, 14)">
+                        <path d="M5,3 L19,3 C20.6568546,3 22,4.34314597 22,6 L22,16 C22,17.6568546 20.6568546,19 19,19 L15.3027754,19 L12.6933756,20.7396011 C12.2735004,21.019516 11.7264986,21.019516 11.3066244,20.7396011 L8.69722414,19 L5,19 C3.34314561,19 2,17.6568537 2,16 L2,6 C2,4.34314573 3.34314585,3 5,3 Z M8.5,13 C7.67157269,13 7,12.3284273 7,11.5 C7,10.6715727 7.67157269,10 8.5,10 C9.32842731,10 10,10.6715727 10,11.5 C10,12.3284273 9.32842731,13 8.5,13 Z M17,11.5 C17,10.6715727 16.3284273,10 15.5,10 C14.6715727,10 14,10.6715727 14,11.5 C14,12.3284273 14.6715727,13 15.5,13 C16.3284273,13 17,12.3284273 17,11.5 Z" id="message_1_fill"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

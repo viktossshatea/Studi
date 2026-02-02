@@ -10,12 +10,13 @@ import Combine
 import SwiftUI
 
 final class RootViewModel: ObservableObject {
+    @Published var path = [Destination]()
     
-    enum State {
-        case onBoarding
-        case authorization
-        case main
+    func checkUsersAuthorization(path: inout [Destination]) {
+        if UserDefaults.standard.bool(forKey: "haveSeenOnBoarding") {
+            path = [.home]
+        } else {
+            path = [.onBoarding]
+        }
     }
-    
-    @Published private(set) var state: State = .onBoarding
 }

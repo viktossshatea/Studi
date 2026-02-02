@@ -15,4 +15,6 @@ class SignUpViewModel: ObservableObject {
     @Published var errorMessage = ""
     @Published var showTerms = false
     @Published var termsApplied = false
+    @Published var isLoading = false
+    @Published var error: APIError?
 }

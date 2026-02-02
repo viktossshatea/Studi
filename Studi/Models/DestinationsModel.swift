@@ -6,7 +6,13 @@
 //
 
 enum Destination: Hashable {
+    case onBoarding
     case signUp
     case logIn
     case forgotPassword
+    case home
+    case courses
+    case search
+    case messages
+    case account
 }

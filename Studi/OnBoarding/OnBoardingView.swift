@@ -9,7 +9,7 @@ import SwiftUI
 import Combine
 
 struct OnBoardingView: View {
-    @Binding var path: NavigationPath
+    @Binding var path: [Destination]
     @StateObject var vm = OnBoardingViewModel()
     @Environment(\.colorScheme) var colorSheme
     
@@ -71,7 +71,8 @@ struct OnBoardingView: View {
                 if vm.showButtons {
                     HStack {
                         Button{
-                            path.append(Destination.signUp)
+                            UserDefaults.standard.set(true, forKey: "haveSeenOnBoarding")
+                            path.append(.signUp)
                         } label: {
                             ZStack {
                                 RoundedRectangle(cornerRadius: 12)
@@ -82,7 +83,8 @@ struct OnBoardingView: View {
                         }
                         
                         Button {
-                            path.append(Destination.logIn)
+                            UserDefaults.standard.set(true, forKey: "haveSeenOnBoarding")
+                            path.append(.logIn)
                         } label: {
                             ZStack {
                                 RoundedRectangle(cornerRadius: 12).stroke(.accent)
@@ -117,6 +119,6 @@ struct OnBoardingView: View {
 }
 
 #Preview {
-    @Previewable @State var path = NavigationPath()
-    return OnBoardingView(path: $path)
+    @Previewable @State var path = [Destination]()
+    OnBoardingView(path: $path)
 }
